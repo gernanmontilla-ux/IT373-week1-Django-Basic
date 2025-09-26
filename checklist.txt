@@ -1,0 +1,8 @@
+Gernan D. Montilla
+BSIT - 3C (IT373, Assignment 2)
+
+Python version: 3.13.7
+Venv active: Yes
+Django version: 5.2.6
+Runserver working: Yes
+Git remote: https://github.com/gernanmontilla-ux/IT373-week1-Django-Basic.git
